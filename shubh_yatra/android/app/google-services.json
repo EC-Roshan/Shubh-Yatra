@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805401171258",
+    "project_id": "shubhyatra-21338",
+    "storage_bucket": "shubhyatra-21338.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805401171258:android:48ae4efdefe62f08e5ec03",
+        "android_client_info": {
+          "package_name": "com.example.shubh_yatra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC51iGAcRN2oljvo_-Eh4nR5EXhA853imE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
